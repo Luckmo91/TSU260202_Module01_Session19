@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="script2.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <div class="card">
+        <h1>Task Management</h1>
+        <form id="task-form" class="input-group">
+            <input type="text" id="content" placeholder="Content" class="input-field content-input">
+            <input type="date" id="dueDate" class="input-field date-input">
+            <select id="status" class="input-field select-input">
+                <option value="" disabled selected>Choose status</option>
+                <option value="Pending">Pending</option>
+                <option value="Fullfill">Fullfill</option>
+                <option value="Reject">Reject</option>
+            </select>
+            <input type="text" id="assignedTo" placeholder="Username" class="input-field user-input">
+            <button type="submit" class="btn-submit">Submit</button>
+        </form>
+
+
+        <table class="task-table">
+            <thead>
+                <tr>
+                    <th style="width: 40px;">#</th>
+                    <th>Content</th>
+                    <th>Due date</th>
+                    <th>Status</th>
+                    <th>Assigned to</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="task-list">
+                <tr>
+                    <td>1</td>
+                    <td>Learn Javascript Session 01</td>
+                    <td>2023-04-17</td>
+                    <td>Pending</td>
+                    <td>Anh Bách</td>
+                    <td>
+                        <button class="btn-action">Sửa</button>
+                        <button class="btn-action">Xóa</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+<script src="script2.js"></script>
+
+</body>
+</html>
